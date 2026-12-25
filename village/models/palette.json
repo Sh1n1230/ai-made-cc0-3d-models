@@ -1,0 +1,389 @@
+{
+  "materials": [
+    {
+      "name": "village_bark",
+      "color": [
+        0.14,
+        0.065,
+        0.032
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_birch",
+      "color": [
+        0.68,
+        0.62,
+        0.52
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_grass",
+      "color": [
+        0.16,
+        0.32,
+        0.1
+      ],
+      "smoothness": 0.05,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_grass_light",
+      "color": [
+        0.2,
+        0.37,
+        0.11
+      ],
+      "smoothness": 0.05,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_path",
+      "color": [
+        0.5,
+        0.36,
+        0.19
+      ],
+      "smoothness": 0.05,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_leaf_dark",
+      "color": [
+        0.035,
+        0.15,
+        0.055
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_leaf",
+      "color": [
+        0.085,
+        0.28,
+        0.07
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_leaf_light",
+      "color": [
+        0.25,
+        0.44,
+        0.09
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_pine_dark",
+      "color": [
+        0.015,
+        0.075,
+        0.05
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_pine",
+      "color": [
+        0.03,
+        0.16,
+        0.1
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_pine_light",
+      "color": [
+        0.06,
+        0.23,
+        0.125
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_wood",
+      "color": [
+        0.36,
+        0.17,
+        0.07
+      ],
+      "smoothness": 0.2,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_wood_dark",
+      "color": [
+        0.16,
+        0.06,
+        0.025
+      ],
+      "smoothness": 0.2,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_dead_wood",
+      "color": [
+        0.1,
+        0.075,
+        0.075
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_stone",
+      "color": [
+        0.42,
+        0.4,
+        0.36
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_stone_dark",
+      "color": [
+        0.2,
+        0.19,
+        0.185
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_plaster",
+      "color": [
+        0.74,
+        0.58,
+        0.38
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_glass",
+      "color": [
+        0.1,
+        0.2,
+        0.24
+      ],
+      "smoothness": 0.7,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_rock",
+      "color": [
+        0.24,
+        0.26,
+        0.29
+      ],
+      "smoothness": 0.05,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_rock_dark",
+      "color": [
+        0.15,
+        0.17,
+        0.2
+      ],
+      "smoothness": 0.05,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_straw",
+      "color": [
+        0.58,
+        0.4,
+        0.13
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_roof",
+      "color": [
+        0.48,
+        0.12,
+        0.055
+      ],
+      "smoothness": 0.2,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_soil",
+      "color": [
+        0.045,
+        0.022,
+        0.012
+      ],
+      "smoothness": 0.0,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_roof_green",
+      "color": [
+        0.06,
+        0.22,
+        0.19
+      ],
+      "smoothness": 0.2,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_enamel",
+      "color": [
+        0.045,
+        0.19,
+        0.18
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_cream",
+      "color": [
+        0.8,
+        0.66,
+        0.46
+      ],
+      "smoothness": 0.3,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_brass",
+      "color": [
+        0.62,
+        0.33,
+        0.08
+      ],
+      "smoothness": 0.6,
+      "metallic": 0.3,
+      "emission": 0.0
+    },
+    {
+      "name": "village_red",
+      "color": [
+        0.52,
+        0.06,
+        0.035
+      ],
+      "smoothness": 0.4,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_red_dark",
+      "color": [
+        0.26,
+        0.025,
+        0.02
+      ],
+      "smoothness": 0.4,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_sky",
+      "color": [
+        0.22,
+        0.45,
+        0.56
+      ],
+      "smoothness": 0.3,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_iron",
+      "color": [
+        0.035,
+        0.035,
+        0.04
+      ],
+      "smoothness": 0.4,
+      "metallic": 0.2,
+      "emission": 0.0
+    },
+    {
+      "name": "village_steel",
+      "color": [
+        0.42,
+        0.42,
+        0.42
+      ],
+      "smoothness": 0.6,
+      "metallic": 0.3,
+      "emission": 0.0
+    },
+    {
+      "name": "village_snow",
+      "color": [
+        0.84,
+        0.9,
+        0.95
+      ],
+      "smoothness": 0.2,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_ice",
+      "color": [
+        0.36,
+        0.62,
+        0.74
+      ],
+      "smoothness": 0.7,
+      "metallic": 0.0,
+      "emission": 0.0
+    },
+    {
+      "name": "village_glow",
+      "color": [
+        1.0,
+        0.62,
+        0.22
+      ],
+      "smoothness": 0.2,
+      "metallic": 0.0,
+      "emission": 1.5
+    }
+  ]
+}
