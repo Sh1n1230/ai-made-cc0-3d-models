@@ -9,7 +9,7 @@ Claude Opus 5.6 can now make wonderful 3D models. They're too good to keep to my
 | [Village](village/) | 47 models: houses, trees, mountains, props, and terrain | <a href="village/"><img src="village/previews/set-houses-1.jpg" width="320" alt="Village houses"></a> |
 | [Psychedelic Club](psychedelic-club/) | An animated club room | <a href="psychedelic-club/"><img src="psychedelic-club/previews/overview.jpg" width="320" alt="Psychedelic club"></a> |
 
-All models are FBX files made in Blender. They are low-poly and use flat-colored materials instead of textures.
+All models were made in Blender and come as FBX and GLB files. They are low-poly and use flat-colored materials instead of textures.
 
 ## License
 

@@ -1,0 +1,12 @@
+# Blender backups
+*.blend[0-9]*
+*.blend@
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
